@@ -40,3 +40,32 @@ The property and energy data are synthetic. Variable energy cost is consumption 
 Phase 2: Excel portfolio KPIs and costs, consumption and EUI trends. Later phases: SQL Server analytics; Power Query and data modelling; Power BI and DAX; sustainability performance; reporting and recommendations. These are planned, not completed.
 
 **Mevic Consultants** | [mevicconsultants.com](https://mevicconsultants.com)
+## Phase 2 – Advanced Excel Energy Analytics & Executive Dashboard
+
+**Status:** Completed analytical development
+
+Developed an interactive Executive Energy Management Dashboard for Mevic Consultants, analysing five fictional commercial buildings, nine energy meters and 324 monthly energy records covering 2023–2025.
+
+### Analytical techniques
+- Data enrichment using XLOOKUP and SUMIFS
+- Regional and building-level performance analysis
+- Energy Use Intensity (EUI) and Energy Cost Intensity (ECI)
+- Weighted energy tariff analysis
+- Year-on-year performance analysis
+- Three-factor cost variance decomposition
+- Dynamic KPI calculations and executive dashboard reporting
+
+### Key 2025 findings
+- Annual energy consumption: 1,150,673.30 kWh
+- Annual energy expenditure: £244,636.05
+- Year-on-year consumption change: −2.80%
+- Year-on-year expenditure change: −3.30%
+- Portfolio EUI: 21.92 kWh/m²/year
+- Portfolio ECI: £4.66/m²/year
+- Electricity expenditure contribution: 89.11%
+
+**Tools:** Microsoft Excel, PivotTables, advanced formulas, statistical modelling, data validation and interactive charts.
+
+The project uses a synthetic dataset for technical research and professional portfolio development.
+
+**Next phase:** SQL Server Energy Analytics.
