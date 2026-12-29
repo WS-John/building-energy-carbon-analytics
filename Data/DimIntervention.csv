@@ -1,0 +1,6 @@
+InterventionID,BuildingID,Intervention,EffectiveDate,ExpectedSaving_pct,EnergyType,Status,EvidenceType
+INT001,B002,LED lighting and controls,2024-07-01,0.07,Electricity,Implemented,Illustrative
+INT002,B002,Boiler optimisation,2024-07-01,0.06,Natural Gas,Implemented,Illustrative
+INT003,B004,Building controls recommissioning,2025-01-01,0.1,Electricity,Implemented,Illustrative
+INT004,B004,Heating controls upgrade,2025-01-01,0.12,Natural Gas,Implemented,Illustrative
+INT005,B001,Solar PV feasibility study,2026-01-01,0.08,Electricity,Proposed,Illustrative

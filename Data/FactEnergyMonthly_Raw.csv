@@ -1,0 +1,326 @@
+MeterID,BuildingID,MonthStart,EnergyType,Consumption_kWh,UnitCost_GBP_per_kWh,Unit,DataStatus
+M-B001-E,B001,2023-01-01,Electricity,15114.3,0.277,kWh,Actual
+M-B001-G,B001,2023-01-01,Natural Gas,11342.2,0.0815,kWh,Actual
+M-B001-E,B001,2023-02-01,Electricity,15508.4,0.2651,kWh,Actual
+M-B001-G,B001,2023-02-01,Natural Gas,12284.8,0.0854,kWh,Actual
+M-B001-E,B001,2023-03-01,Electricity,13507.3,0.2843,kWh,Actual
+M-B001-G,B001,2023-03-01,Natural Gas,9218.4,0.0824,kWh,Actual
+M-B001-E,B001,2023-04-01,Electricity,14001.6,0.2703,kWh,Actual
+M-B001-G,B001,2023-04-01,Natural Gas,7605.8,0.0831,kWh,Actual
+M-B001-E,B001,2023-05-01,Electricity,15089.2,0.2734,kWh,Actual
+M-B001-G,B001,2023-05-01,Natural Gas,5611.9,0.085,kWh,Actual
+M-B001-E,B001,2023-06-01,Electricity,16452.1,0.2748,kWh,Actual
+M-B001-G,B001,2023-06-01,Natural Gas,3575.6,0.0841,kWh,Actual
+M-B001-E,B001,2023-07-01,Electricity,14919.5,0.2472,kWh,Actual
+M-B001-G,B001,2023-07-01,Natural Gas,2564.8,0.0793,kWh,Actual
+M-B001-E,B001,2023-08-01,Electricity,17626.0,0.2642,kWh,Actual
+M-B001-G,B001,2023-08-01,Natural Gas,3284.5,0.0824,kWh,Actual
+M-B001-E,B001,2023-09-01,Electricity,14450.0,0.2746,kWh,Actual
+M-B001-G,B001,2023-09-01,Natural Gas,,0.0765,kWh,Actual
+M-B001-E,B001,2023-10-01,Electricity,13638.4,0.2761,kWh,Actual
+M-B001-G,B001,2023-10-01,Natural Gas,7278.6,0.0799,kWh,Actual
+M-B001-E,B001,2023-11-01,Electricity,15069.1,0.2693,kWh,Actual
+M-B001-G,B001,2023-11-01,Natural Gas,10837.1,0.0806,kWh,Actual
+M-B001-E,B001,2023-12-01,Electricity,15414.6,0.2634,kWh,Actual
+M-B001-G,B001,2023-12-01,Natural Gas,11798.3,0.0898,kWh,Actual
+M-B001-E,B001,2024-01-01,Electricity,14567.9,0.269,kWh,Actual
+M-B001-G,B001,2024-01-01,Natural Gas,12208.4,0.0833,kWh,Actual
+M-B001-E,B001,2024-02-01,Electricity,14331.2,0.2615,kWh,Actual
+M-B001-G,B001,2024-02-01,Natural Gas,12462.6,0.0864,kWh,Actual
+M-B001-E,B001,2024-03-01,Electricity,14950.9,0.2724,kWh,Actual
+M-B001-G,B001,2024-03-01,Natural Gas,9271.0,0.0863,kWh,Actual
+M-B001-E,B001,2024-04-01,Electricity,15909.4,0.2661,kWh,Actual
+M-B001-G,B001,2024-04-01,Natural Gas,7803.5,0.0818,kWh,Actual
+M-B001-E,B001,2024-05-01,Electricity,15135.3,0.278,kWh,Actual
+M-B001-G,B001,2024-05-01,Natural Gas,5655.1,0.0809,kWh,Actual
+M-B001-E,B001,2024-06-01,Electricity,15645.3,0.2411,kWh,Actual
+M-B001-G,B001,2024-06-01,Natural Gas,3285.9,0.0875,kWh,Actual
+M-B001-E,B001,2024-07-01,Electricity,15214.0,0.294,kWh,Actual
+M-B001-G,B001,2024-07-01,Natural Gas,2976.0,0.0798,kWh,Actual
+M-B001-E,B001,2024-08-01,Electricity,16315.7,0.2745,kWh,Actual
+M-B001-G,B001,2024-08-01,Natural Gas,3077.4,0.0847,kWh,Actual
+M-B001-E,B001,2024-09-01,Electricity,14081.6,0.281,kWh,Actual
+M-B001-G,B001,2024-09-01,Natural Gas,4845.0,0.0876,kWh,Actual
+M-B001-E,B001,2024-10-01,Electricity,16006.6,0.2607,kWh,Actual
+M-B001-G,B001,2024-10-01,Natural Gas,7173.6,0.0802,kWh,Actual
+M-B001-E,B001,2024-11-01,Electricity,15530.8,0.2363,kWh,Actual
+M-B001-G,B001,2024-11-01,Natural Gas,9624.5,0.0753,kWh,Actual
+M-B001-E,B001,2024-12-01,Electricity,14728.2,0.2674,kWh,Actual
+M-B001-G,B001,2024-12-01,Natural Gas,10752.5,0.0848,kWh,Actual
+M-B001-E,B001,2025-01-01,Electricity,16332.8,0.264,kWh,Actual
+M-B001-G,B001,2025-01-01,Natural Gas,11905.5,0.079,kWh,Actual
+M-B001-E,B001,2025-02-01,Electricity,15100.9,0.2656,kWh,Actual
+M-B001-G,B001,2025-02-01,Natural Gas,10929.3,0.0856,kWh,Actual
+M-B001-E,B001,2025-03-01,Electricity,15148.3,0.2476,kWh,Actual
+M-B001-G,B001,2025-03-01,Natural Gas,9508.7,0.083,kWh,Actual
+M-B001-E,B001,2025-04-01,Electricity,16058.7,0.262,kWh,Actual
+M-B001-G,B001,2025-04-01,Natural Gas,7818.5,0.0724,kWh,Actual
+M-B001-E,B001,2025-05-01,Electricity,16413.5,0.2509,kWh,Actual
+M-B001-G,B001,2025-05-01,Natural Gas,5391.0,0.0829,kWh,Actual
+M-B001-E,B001,2025-06-01,Electricity,15569.4,0.2496,kWh,Actual
+M-B001-G,B001,2025-06-01,Natural Gas,3657.7,0.0799,kWh,Actual
+M-B001-E,B001,2025-07-01,Electricity,16057.1,0.2803,kWh,Actual
+M-B001-G,B001,2025-07-01,Natural Gas,2930.9,0.0795,kWh,Actual
+M-B001-E,B001,2025-08-01,Electricity,16308.0,0.2526,kWh,Actual
+M-B001-G,B001,2025-08-01,Natural Gas,2992.1,0.0763,kWh,Actual
+M-B001-E,B001,2025-09-01,Electricity,15223.6,0.2576,kWh,Actual
+M-B001-G,B001,2025-09-01,Natural Gas,5398.2,0.0802,kWh,Actual
+M-B001-E,B001,2025-10-01,Electricity,14643.1,0.2601,kWh,Actual
+M-B001-G,B001,2025-10-01,Natural Gas,8153.4,0.0778,kWh,Actual
+M-B001-E,B001,2025-11-01,Electricity,13509.3,0.2613,kWh,Actual
+M-B001-G,B001,2025-11-01,Natural Gas,9917.7,0.0812,kWh,Actual
+M-B001-E,B001,2025-12-01,Electricity,15003.1,0.2896,kWh,Actual
+M-B001-G,B001,2025-12-01,Natural Gas,11315.6,0.0807,kWh,Actual
+M-B002-E,B002,2023-01-01,Electricity,10174.7,0.2872,kWh,Actual
+M-B002-G,B002,2023-01-01,Natural Gas,8343.1,0.0887,kWh,Actual
+M-B002-E,B002,2023-02-01,Electricity,10267.5,0.2796,kWh,Actual
+M-B002-G,B002,2023-02-01,Natural Gas,7729.5,0.0752,kWh,Actual
+M-B002-E,B002,2023-03-01,Electricity,9524.3,0.2456,kWh,Actual
+M-B002-G,B002,2023-03-01,Natural Gas,6773.3,0.0799,kWh,Actual
+M-B002-E,B002,2023-04-01,Electricity,9606.7,0.275,kWh,Actual
+M-B002-G,B002,2023-04-01,Natural Gas,5307.2,0.0915,kWh,Actual
+M-B002-E,B002,2023-05-01,Electricity,10758.7,0.28,kWh,Actual
+M-B002-G,B002,2023-05-01,Natural Gas,3829.9,0.0803,kWh,Actual
+M-B002-E,B002,2023-06-01,Electricity,11043.9,0.2688,kWh,Actual
+M-B002-G,B002,2023-06-01,Natural Gas,2503.0,0.0858,kWh,Actual
+M-B002-E,B002,2023-07-01,Electricity,10448.3,0.254,kWh,Actual
+M-B002-G,B002,2023-07-01,Natural Gas,2018.0,0.0865,kWh,Actual
+M-B002-E,B002,2023-08-01,Electricity,11025.9,0.2541,kWh,Actual
+M-B002-G,B002,2023-08-01,Natural Gas,2194.6,0.0811,kWh,Actual
+M-B002-E,B002,2023-09-01,Electricity,2194.6,0.2625,kWh,Actual
+M-B002-G,B002,2023-09-01,Natural Gas,3180.0,0.0757,kWh,Actual
+M-B002-E,B002,2023-10-01,Electricity,10837.2,0.2376,kWh,Actual
+M-B002-G,B002,2023-10-01,Natural Gas,4815.8,0.0783,kWh,Actual
+M-B002-E,B002,2023-11-01,Electricity,9630.5,0.2704,kWh,Actual
+M-B002-G,B002,2023-11-01,Natural Gas,6977.1,0.0842,kWh,Actual
+M-B002-E,B002,2023-12-01,Electricity,10837.7,0.2456,kWh,Actual
+M-B002-G,B002,2023-12-01,Natural Gas,7040.6,0.086,kWh,Actual
+M-B002-E,B002,2024-01-01,Electricity,10779.3,0.2866,kWh,Actual
+M-B002-G,B002,2024-01-01,Natural Gas,8655.9,0.0805,kWh,Actual
+M-B002-E,B002,2024-02-01,Electricity,11099.0,0.2864,kWh,Actual
+M-B002-G,B002,2024-02-01,Natural Gas,8345.9,0.0783,kWh,Actual
+M-B002-E,B002,2024-03-01,Electricity,10837.0,0.2739,kWh,Actual
+M-B002-G,B002,2024-03-01,Natural Gas,6943.4,0.0834,kWh,Actual
+M-B002-E,B002,2024-04-01,Electricity,10884.2,0.2857,kWh,Actual
+M-B002-G,B002,2024-04-01,Natural Gas,5556.4,0.083,kWh,Actual
+M-B002-E,B002,2024-05-01,Electricity,10330.5,0.2657,kWh,Actual
+M-B002-G,B002,2024-05-01,Natural Gas,3573.8,0.0818,kWh,Actual
+M-B002-E,B002,2024-06-01,Electricity,11471.4,0.2655,kWh,Actual
+M-B002-G,B002,2024-06-01,Natural Gas,2523.9,0.0777,kWh,Actual
+M-B002-E,B002,2024-07-01,Electricity,10821.7,0.2436,kWh,Actual
+M-B002-G,B002,2024-07-01,Natural Gas,1974.7,0.086,kWh,Actual
+M-B002-E,B002,2024-08-01,Electricity,9898.5,0.2691,kWh,Actual
+M-B002-G,B002,2024-08-01,Natural Gas,1995.4,0.0871,kWh,Actual
+M-B002-E,B002,2024-09-01,Electricity,9651.0,0.2626,kWh,Actual
+M-B002-G,B002,2024-09-01,Natural Gas,3129.8,0.083,kWh,Actual
+M-B002-E,B002,2024-10-01,Electricity,9649.7,0.2683,kWh,Actual
+M-B002-G,B002,2024-10-01,Natural Gas,4606.0,0.0801,kWh,Actual
+M-B002-E,B002,2024-11-01,Electricity,9333.0,0.2654,kWh,Actual
+M-B002-G,B002,2024-11-01,Natural Gas,6435.7,0.0869,kWh,Actual
+M-B002-E,B002,2024-12-01,Electricity,9272.2,0.256,kWh,Actual
+M-B002-G,B002,2024-12-01,Natural Gas,7010.6,0.0807,kWh,Actual
+M-B002-E,B002,2025-01-01,Electricity,9914.7,0.286,kWh,Actual
+M-B002-G,B002,2025-01-01,Natural Gas,8049.0,0.0825,kWh,Actual
+M-B002-E,B002,2025-02-01,Electricity,9912.1,0.2607,kWh,Actual
+M-B002-G,B002,2025-02-01,Natural Gas,7212.9,0.0856,kWh,Actual
+M-B002-E,B002,2025-03-01,Electricity,9842.9,0.2418,kWh,Actual
+M-B002-G,B002,2025-03-01,Natural Gas,6463.5,0.0781,kWh,Actual
+M-B002-E,B002,2025-04-01,Electricity,9855.4,0.2489,kWh,Actual
+M-B002-G,B002,2025-04-01,Natural Gas,4786.4,0.0797,kWh,Actual
+M-B002-E,B002,2025-05-01,Electricity,9745.2,0.2423,kWh,Actual
+M-B002-G,B002,2025-05-01,Natural Gas,3303.3,0.082,kWh,Actual
+M-B002-E,B002,2025-06-01,Electricity,11037.8,0.2517,kWh,Actual
+M-B002-G,B002,2025-06-01,Natural Gas,2250.6,0.0776,kWh,Actual
+M-B002-E,B002,2025-07-01,Electricity,9350.3,0.255,kWh,Actual
+M-B002-G,B002,2025-07-01,Natural Gas,1855.0,0.0804,kWh,Actual
+M-B002-E,B002,2025-08-01,Electricity,10029.5,0.2707,kWh,Actual
+M-B002-G,B002,2025-08-01,Natural Gas,1793.4,0.0836,kWh,Actual
+M-B002-E,B002,2025-09-01,Electricity,10392.8,0.2623,kWh,Actual
+M-B002-G,B002,2025-09-01,Natural Gas,2994.1,0.0823,kWh,Actual
+M-B002-E,B002,2025-10-01,Electricity,9420.4,0.2768,kWh,Actual
+M-B002-G,B002,2025-10-01,Natural Gas,5289.8,0.0877,kWh,Actual
+M-B002-E,B002,2025-11-01,Electricity,9184.8,0.2664,kWh,Estimated
+M-B002-G,B002,2025-11-01,Natural Gas,6398.1,0.0813,kWh,Actual
+M-B002-E,B002,2025-12-01,Electricity,9603.5,0.2651,kWh,Actual
+M-B002-G,B002,2025-12-01,Natural Gas,7640.9,0.0867,kWh,Actual
+M-B003-E,B003,2023-01-01,Electricity,18596.2,0.2763,kWh,Actual
+M-B003-G,B003,2023-01-01,Natural Gas,15836.3,0.0828,kWh,Actual
+M-B003-E,B003,2023-02-01,Electricity,18783.9,0.269,kWh,Actual
+M-B003-G,B003,2023-02-01,Natural Gas,12212.8,0.0835,kWh,Actual
+M-B003-E,B003,2023-03-01,Electricity,18142.8,0.2565,kWh,Actual
+M-B003-G,B003,2023-03-01,Natural Gas,13027.8,0.0801,kWh,Actual
+M-B003-E,B003,2023-04-01,Electricity,19590.8,0.253,kWh,Actual
+M-B003-G,B003,2023-04-01,Natural Gas,9709.9,0.0819,kWh,Actual
+M-B003-E,B003,2023-05-01,Electricity,19304.3,0.2616,kWh,Actual
+M-B003-G,B003,2023-05-01,Natural Gas,7155.1,0.0829,kWh,Actual
+M-B003-E,B003,2023-06-01,Electricity,20827.8,0.248,kWh,Actual
+M-B003-G,B003,2023-06-01,Natural Gas,4831.1,0.0839,kWh,Actual
+M-B003-E,B003,2023-07-01,Electricity,21585.0,0.2481,kWh,Actual
+M-B003-G,B003,2023-07-01,Natural Gas,3920.0,0.0808,kWh,Actual
+M-B003-E,B003,2023-08-01,Electricity,22710.8,0.2637,kWh,Actual
+M-B003-G,B003,2023-08-01,Natural Gas,3991.7,0.0851,kWh,Actual
+M-B003-E,B003,2023-09-01,Electricity,18364.7,0.26,kWh,Actual
+M-B003-G,B003,2023-09-01,Natural Gas,6511.1,0.082,kWh,Actual
+M-B003-E,B003,2023-10-01,Electricity,19553.1,0.2502,kWh,Actual
+M-B003-G,B003,2023-10-01,Natural Gas,10436.0,0.08,kWh,Actual
+M-B003-E,B003,2023-11-01,Electricity,18785.9,0.261,kWh,Actual
+M-B003-G,B003,2023-11-01,Natural Gas,13313.2,0.0834,kWh,Actual
+M-B003-E,B003,2023-12-01,Electricity,18089.7,0.2388,kWh,Actual
+M-B003-G,B003,2023-12-01,Natural Gas,14166.5,0.082,kWh,Actual
+M-B003-E,B003,2024-01-01,Electricity,19271.2,0.2587,kWh,Actual
+M-B003-G,B003,2024-01-01,Natural Gas,15236.0,0.0859,kWh,Actual
+M-B003-E,B003,2024-02-01,Electricity,19547.9,0.2734,kWh,Actual
+M-B003-G,B003,2024-02-01,Natural Gas,14421.4,0.079,kWh,Actual
+M-B003-E,B003,2024-03-01,Electricity,19095.6,0.2501,kWh,Actual
+M-B003-G,B003,2024-03-01,Natural Gas,11772.0,0.0824,kWh,Actual
+M-B003-E,B003,2024-04-01,Electricity,19401.2,0.2664,kWh,Actual
+M-B003-G,B003,2024-04-01,Natural Gas,9833.4,0.0814,kWh,Actual
+M-B003-E,B003,2024-05-01,Electricity,18766.5,0.2521,kWh,Actual
+M-B003-G,B003,2024-05-01,Natural Gas,7238.7,0.0878,kWh,Actual
+M-B003-E,B003,2024-06-01,Electricity,19304.6,0.254,kWh,Actual
+M-B003-G,B003,2024-06-01,Natural Gas,4698.7,0.0873,kWh,Actual
+M-B003-E,B003,2024-07-01,Electricity,20803.8,0.2702,kWh,Actual
+M-B003-G,B003,2024-07-01,Natural Gas,3856.9,0.0824,kWh,Actual
+M-B003-E,B003,2024-08-01,Electricity,20814.8,0.2578,kWh,Actual
+M-B003-G,B003,2024-08-01,Natural Gas,3864.6,0.0852,kWh,Actual
+M-B003-E,B003,2024-09-01,Electricity,19898.2,0.2767,kWh,Actual
+M-B003-G,B003,2024-09-01,Natural Gas,6855.0,0.0865,kWh,Actual
+M-B003-E,B003,2024-10-01,Electricity,19274.8,0.2487,kWh,Actual
+M-B003-G,B003,2024-10-01,Natural Gas,9040.8,0.0872,kWh,Actual
+M-B003-E,B003,2024-11-01,Electricity,18467.6,0.2662,kWh,Actual
+M-B003-G,B003,2024-11-01,Natural Gas,12741.9,0.0865,kWh,Actual
+M-B003-E,B003,2024-12-01,Electricity,19138.9,0.256,kWh,Actual
+M-B003-G,B003,2024-12-01,Natural Gas,14398.6,0.0813,kWh,Actual
+M-B003-E,B003,2025-01-01,Electricity,17147.0,0.2543,kWh,Actual
+M-B003-G,B003,2025-01-01,Natural Gas,15063.6,0.0793,kWh,Actual
+M-B003-E,B003,2025-02-01,Electricity,19055.0,0.2639,kWh,Actual
+M-B003-G,B003,2025-02-01,Natural Gas,14522.6,0.0889,kWh,Actual
+M-B003-E,B003,2025-03-01,Electricity,19599.7,0.2707,kWh,Actual
+M-B003-G,B003,2025-03-01,Natural Gas,11792.5,0.0861,kWh,Actual
+M-B003-E,B003,2025-04-01,Electricity,18602.3,0.2734,kWh,Actual
+M-B003-G,B003,2025-04-01,Natural Gas,9671.4,0.082,kWh,Actual
+M-B003-E,B003,2025-05-01,Electricity,18354.5,0.2619,kWh,Actual
+M-B003-G,B003,2025-05-01,Natural Gas,6433.6,0.0781,kWh,Actual
+M-B003-E,B003,2025-06-01,Electricity,20397.5,0.2512,kWh,Actual
+M-B003-G,B003,2025-06-01,Natural Gas,4144.6,0.0815,kWh,Actual
+M-B003-E,B003,2025-07-01,Electricity,20762.7,0.2694,kWh,Actual
+M-B003-G,B003,2025-07-01,Natural Gas,3884.3,0.0767,kWh,Actual
+M-B003-E,B003,2025-08-01,Electricity,19572.7,0.2612,kWh,Actual
+M-B003-G,B003,2025-08-01,Natural Gas,3909.0,0.0845,kWh,Actual
+M-B003-E,B003,2025-09-01,Electricity,19569.4,0.2882,kWh,Actual
+M-B003-G,B003,2025-09-01,Natural Gas,6953.5,0.0771,kWh,Actual
+M-B003-E,B003,2025-10-01,Electricity,18212.7,0.27,kWh,Actual
+M-B003-G,B003,2025-10-01,Natural Gas,9374.7,0.0794,kWh,Actual
+M-B003-E,B003,2025-11-01,Electricity,19915.3,0.2756,kWh,Actual
+M-B003-G,B003,2025-11-01,Natural Gas,12857.1,0.0813,kWh,Actual
+M-B003-E,B003,2025-12-01,Electricity,16607.2,0.2507,kWh,Actual
+M-B003-G,B003,2025-12-01,Natural Gas,15224.8,0.0818,kWh,Actual
+M-B004-E,B004,2023-01-01,Electricity,8365.6,0.2737,kWh,Actual
+M-B004-G,B004,2023-01-01,Natural Gas,9204.6,0.0842,kWh,Actual
+M-B004-E,B004,2023-02-01,Electricity,8166.1,0.2689,kWh,Actual
+M-B004-G,B004,2023-02-01,Natural Gas,8573.2,0.0821,kWh,Actual
+M-B004-E,B004,2023-03-01,Electricity,8087.3,0.2852,kWh,Actual
+M-B004-G,B004,2023-03-01,Natural Gas,7454.8,0.0862,kWh,Actual
+M-B004-E,B004,2023-04-01,Electricity,7691.6,0.2766,kWh,Actual
+M-B004-G,B004,2023-04-01,Natural Gas,6497.6,0.0788,kWh,Actual
+M-B004-E,B004,2023-05-01,Electricity,8386.0,0.2859,kWh,Actual
+M-B004-G,B004,2023-05-01,Natural Gas,4389.4,0.086,kWh,Actual
+M-B004-E,B004,2023-06-01,Electricity,9053.9,0.255,kWh,Actual
+M-B004-G,B004,2023-06-01,Natural Gas,3023.7,0.0846,kWh,Actual
+M-B004-E,B004,2023-07-01,Electricity,9204.6,0.2575,kWh,Actual
+M-B004-G,B004,2023-07-01,Natural Gas,2395.7,0.0796,kWh,Actual
+M-B004-E,B004,2023-08-01,Electricity,8379.6,0.2408,kWh,Actual
+M-B004-G,B004,2023-08-01,Natural Gas,2547.6,0.0822,kWh,Actual
+M-B004-E,B004,2023-09-01,Electricity,8885.3,0.267,kWh,Actual
+M-B004-G,B004,2023-09-01,Natural Gas,3952.9,0.0804,kWh,Actual
+M-B004-E,B004,2023-10-01,Electricity,7840.7,0.2511,kWh,Actual
+M-B004-G,B004,2023-10-01,Natural Gas,5576.9,0.0822,kWh,Actual
+M-B004-E,B004,2023-11-01,Electricity,7339.0,0.253,kWh,Actual
+M-B004-G,B004,2023-11-01,Natural Gas,8590.8,0.0709,kWh,Actual
+M-B004-E,B004,2023-12-01,Electricity,8352.7,0.2718,kWh,Actual
+M-B004-G,B004,2023-12-01,Natural Gas,9934.4,0.0812,kWh,Actual
+M-B004-E,B004,2024-01-01,Electricity,7985.3,0.2647,kWh,Actual
+M-B004-G,B004,2024-01-01,Natural Gas,8704.7,0.0829,kWh,Actual
+M-B004-E,B004,2024-02-01,Electricity,8554.9,0.2425,kWh,Actual
+M-B004-G,B004,2024-02-01,Natural Gas,8550.0,0.0855,kWh,Actual
+M-B004-E,B004,2024-03-01,Electricity,8606.5,0.2975,kWh,Actual
+M-B004-G,B004,2024-03-01,Natural Gas,7511.8,0.0788,kWh,Actual
+M-B004-E,B004,2024-04-01,Electricity,9002.7,0.2689,kWh,Actual
+M-B004-G,B004,2024-04-01,Natural Gas,5692.4,0.0857,kWh,Actual
+M-B004-E,B004,2024-05-01,Electricity,8248.6,0.288,kWh,Actual
+M-B004-G,B004,2024-05-01,Natural Gas,4503.9,0.0805,kWh,Actual
+M-B004-E,B004,2024-06-01,Electricity,9425.5,0.2442,kWh,Actual
+M-B004-G,B004,2024-06-01,Natural Gas,3043.0,0.0805,kWh,Actual
+M-B004-E,B004,2024-07-01,Electricity,9695.8,0.2468,kWh,Actual
+M-B004-G,B004,2024-07-01,Natural Gas,2553.8,0.0836,kWh,Actual
+M-B004-E,B004,2024-08-01,Electricity,9264.9,0.2685,kWh,Actual
+M-B004-G,B004,2024-08-01,Natural Gas,2617.5,0.0869,kWh,Actual
+M-B004-E,B004,2024-09-01,Electricity,8091.4,0.28,kWh,Actual
+M-B004-G,B004,2024-09-01,Natural Gas,3630.6,0.0833,kWh,Actual
+M-B004-E,B004,2024-10-01,Electricity,8392.6,0.2425,kWh,Actual
+M-B004-G,B004,2024-10-01,Natural Gas,6580.2,0.0844,kWh,Actual
+M-B004-E,B004,2024-11-01,Electricity,8332.7,0.2626,kWh,Actual
+M-B004-G,B004,2024-11-01,Natural Gas,7971.4,0.0797,kWh,Actual
+M-B004-E,B004,2024-12-01,Electricity,8485.7,0.26,kWh,Actual
+M-B004-G,B004,2024-12-01,Natural Gas,10216.5,0.0757,kWh,Actual
+M-B004-E,B004,2025-01-01,Electricity,8085.1,0.2767,kWh,Actual
+M-B004-G,B004,2025-01-01,Natural Gas,8716.8,0.0811,kWh,Actual
+M-B004-E,B004,2025-02-01,Electricity,7180.9,0.2749,kWh,Actual
+M-B004-G,B004,2025-02-01,Natural Gas,8434.6,0.0846,kWh,Actual
+M-B004-E,B004,2025-03-01,Electricity,6818.0,0.2678,kWh,Actual
+M-B004-G,B004,2025-03-01,Natural Gas,6545.4,0.0802,kWh,Actual
+M-B004-E,B004,2025-04-01,Electricity,7504.4,0.2483,kWh,Actual
+M-B004-G,B004,2025-04-01,Natural Gas,5659.3,0.0814,kWh,Actual
+M-B004-E,B004,2025-05-01,Electricity,7230.0,0.2611,kWh,Actual
+M-B004-G,B004,2025-05-01,Natural Gas,4023.5,0.0816,kWh,Actual
+M-B004-E,B004,2025-06-01,Electricity,8541.3,0.2864,kWh,Actual
+M-B004-G,B004,2025-06-01,Natural Gas,2696.4,0.0859,kWh,Actual
+M-B004-E,B004,2025-07-01,Electricity,8345.6,0.2496,kWh,Actual
+M-B004-G,B004,2025-07-01,Natural Gas,1982.1,0.0763,kWh,Actual
+M-B004-E,B004,2025-08-01,Electricity,7362.3,0.2627,kWh,Actual
+M-B004-G,B004,2025-08-01,Natural Gas,2096.4,0.0904,kWh,Actual
+M-B004-E,B004,2025-09-01,Electricity,7711.5,0.2664,kWh,Actual
+M-B004-G,B004,2025-09-01,Natural Gas,3559.1,0.0851,kWh,Actual
+M-B004-E,B004,2025-10-01,Electricity,7566.3,0.2576,kWh,Actual
+M-B004-G,B004,2025-10-01,Natural Gas,5304.7,0.0795,kWh,Actual
+M-B004-E,B004,2025-11-01,Electricity,7116.9,0.2735,kWh,Actual
+M-B004-G,B004,2025-11-01,Natural Gas,6668.4,0.0797,kWh,Actual
+M-B004-E,B004,2025-12-01,Electricity,7606.9,0.2397,kWh,Actual
+M-B004-G,B004,2025-12-01,Natural Gas,7968.7,0.09,kWh,Actual
+M-B005-E,B005,2023-01-01,Electricity,15471.6,0.2448,kWh,Actual
+M-B005-E,B005,2023-02-01,Electricity,15238.5,0.2498,kWh,Actual
+M-B005-E,B005,2023-03-01,Electricity,17472.8,0.2794,kWh,Actual
+M-B005-E,B005,2023-04-01,Electricity,17148.5,0.2768,kWh,Actual
+M-B005-E,B005,2023-05-01,Electricity,15674.4,0.2538,kWh,Actual
+M-B005-E,B005,2023-06-01,Electricity,18395.0,0.2814,kWh,Actual
+M-B005-E,B005,2023-07-01,Electricity,18900.5,0.2462,kWh,Actual
+M-B005-E,B005,2023-08-01,Electricity,17521.9,0.2563,kWh,Actual
+M-B005-E,B005,2023-09-01,Electricity,16777.0,0.2552,kWh,Actual
+M-B005-E,B005,2023-10-01,Electricity,16596.0,0.2738,kWh,Actual
+M-B005-E,B005,2023-11-01,Electricity,16848.8,0.2476,kWh,Actual
+M-B005-E,B005,2023-12-01,Electricity,16460.7,0.2793,kWh,Actual
+M-B005-E,B005,2024-01-01,Electricity,15520.3,0.2369,kWh,Actual
+M-B005-E,B005,2024-02-01,Electricity,15377.3,0.2629,kWh,Actual
+M-B005-E,B005,2024-03-01,Electricity,17034.3,0.2839,kWh,Actual
+M-B005-E,B005,2024-04-01,Electricity,15999.8,0.2613,kWh,Actual
+M-B005-E,B005,2024-05-01,Electricity,16427.7,0.2685,kWh,Actual
+M-B005-E,B005,2024-06-01,Electricity,18663.1,0.3,kWh,Actual
+M-B005-E,B005,2024-07-01,Electricity,18616.3,0.2741,kWh,Actual
+M-B005-E,B005,2024-08-01,Electricity,19032.5,0.2695,kWh,Actual
+M-B005-E,B005,2024-09-01,Electricity,16796.0,0.2684,kWh,Actual
+M-B005-E,B005,2024-10-01,Electricity,16620.1,0.2473,kWh,Actual
+M-B005-E,B005,2024-11-01,Electricity,16431.7,0.2636,kWh,Actual
+M-B005-E,B005,2024-12-01,Electricity,17596.2,0.2714,kWh,Actual
+M-B005-E,B005,2025-01-01,Electricity,15534.6,0.274,kWh,Actual
+M-B005-E,B005,2025-02-01,Electricity,18100.8,0.2793,kWh,Actual
+M-B005-E,B005,2025-03-01,Electricity,16313.9,0.2639,kWh,Actual
+M-B005-E,B005,2025-04-01,Electricity,15499.2,0.2769,kWh,Actual
+M-B005-E,B005,2025-05-01,Electricity,15633.8,0.2585,kWh,Actual
+M-B005-E,B005,2025-06-01,Electricity,18469.5,0.2633,kWh,Actual
+M-B005-E,B005,2025-07-01,Electricity,17598.5,0.25,kWh,Actual
+M-B005-E,B005,2025-08-01,Electricity,18095.0,0.2515,kWh,Actual
+M-B005-E,B005,2025-09-01,Electricity,18273.4,0.2596,kWh,Actual
+M-B005-E,B005,2025-10-01,Electricity,14921.6,0.2727,kWh,Actual
+M-B005-E,B005,2025-11-01,Electricity,16228.0,0.2723,kWh,Actual
+M-B005-E,B005,2025-12-01,Electricity,18039.9,0.2785,kWh,Actual
+M-B001-G,B001,2024-01-01,Natural Gas,12208.4,0.0833,kWh,Actual

@@ -1,0 +1,14 @@
+TableName,ColumnName,DataType,Description
+FactEnergyMonthly,MeterID,Text,Meter identifier; not unique per month
+FactEnergyMonthly,BuildingID,Text,Foreign key to DimBuilding
+FactEnergyMonthly,MonthStart,Date,First day of reporting month
+FactEnergyMonthly,EnergyType,Text,Electricity or Natural Gas
+FactEnergyMonthly,Consumption_kWh,Decimal,Monthly energy consumption in kWh; includes one missing value
+FactEnergyMonthly,UnitCost_GBP_per_kWh,Decimal,Synthetic unit cost; cost estimate = consumption x unit cost
+DimBuilding,FloorArea_m2,Integer,Gross internal floor area for intensity calculations
+FactOccupancyMonthly,OccupancyRate,Decimal,Monthly average occupancy fraction
+FactWeatherMonthly,HeatingDegreeDays,Decimal,Synthetic monthly heating degree days
+FactScope3Activity,BusinessTravel_PassengerKm,Decimal,Activity data for selected business travel
+FactScope3Activity,Waste_kg,Decimal,Waste activity data; disposal route not separately identified
+FactScope3Activity,Water_m3,Decimal,Water activity data
+DimEmissionFactor,EmissionFactor,Decimal,Illustrative factor; confirm official factor and boundary before reporting

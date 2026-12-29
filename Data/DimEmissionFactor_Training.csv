@@ -1,0 +1,16 @@
+ActivityType,Year,EmissionFactor,FactorUnit,FactorNote
+Electricity,2023,0.20705,kgCO2e/kWh,Illustrative training factor; replace with official annual factor
+Electricity,2024,0.20705,kgCO2e/kWh,Illustrative training factor; replace with official annual factor
+Electricity,2025,0.177,kgCO2e/kWh,Illustrative training factor; replace with official annual factor
+Natural Gas,2023,0.18293,kgCO2e/kWh,Illustrative training factor; replace with official annual factor
+Natural Gas,2024,0.18293,kgCO2e/kWh,Illustrative training factor; replace with official annual factor
+Natural Gas,2025,0.18293,kgCO2e/kWh,Illustrative training factor; replace with official annual factor
+Business Travel,2023,0.171,kgCO2e/passenger-km,Illustrative average training factor
+Business Travel,2024,0.171,kgCO2e/passenger-km,Illustrative average training factor
+Business Travel,2025,0.171,kgCO2e/passenger-km,Illustrative average training factor
+Waste,2023,0.45,kgCO2e/kg,Illustrative mixed-waste training factor
+Waste,2024,0.45,kgCO2e/kg,Illustrative mixed-waste training factor
+Waste,2025,0.45,kgCO2e/kg,Illustrative mixed-waste training factor
+Water,2023,0.344,kgCO2e/m3,Illustrative water supply/treatment training factor
+Water,2024,0.344,kgCO2e/m3,Illustrative water supply/treatment training factor
+Water,2025,0.344,kgCO2e/m3,Illustrative water supply/treatment training factor

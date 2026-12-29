@@ -1,0 +1,6 @@
+BuildingID,BuildingName,City,Region,FloorArea_m2,YearBuilt,BuildingType,HeatingSystem,DesignOccupancy,BaselineOccupancyRate
+B001,Riverside House,London,South East,12000,2012,Office,Gas boiler + grid electricity,850,0.82
+B002,Northgate Centre,Manchester,North West,8500,2008,Office,Gas boiler + grid electricity,620,0.76
+B003,Civic Exchange,Birmingham,West Midlands,15000,2018,Office,Gas boiler + grid electricity,1050,0.88
+B004,Harbour Point,Bristol,South West,7000,2001,Office,Gas boiler + grid electricity,510,0.69
+B005,Innovation House,Leeds,Yorkshire and Humber,10000,2021,Office,Air-source heat pump + grid electricity,730,0.91
